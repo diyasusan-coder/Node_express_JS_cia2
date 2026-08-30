@@ -1,0 +1,11 @@
+{
+  "name": "cia2-node-task-logger",
+  "version": "1.0.0",
+  "description": "CIA-2 Practical Set 1 - Command-Line Task Logger (Node.js & Async JS)",
+  "main": "Set1/Task15_logger.js",
+  "scripts": {
+    "start": "node Set1/Task1.js"
+  },
+  "author": "Diya Susan (2463019)",
+  "license": "ISC"
+}
